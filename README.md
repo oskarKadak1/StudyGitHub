@@ -6,11 +6,11 @@ Selle muudatuse tegin GitHub.com-is.
 
 
 
-\## Projekti eesmärk
+## Projekti eesmärk
 
 Projekt dokumenteerib GitHubi harjutustöö käigus tehtud sammud ja toimingud.
 
-\## Kasutamine
+## Kasutamine
 
 1\. Ava projekti fail või veebileht.
 
@@ -18,7 +18,7 @@ Projekt dokumenteerib GitHubi harjutustöö käigus tehtud sammud ja toimingud.
 
 3\. Vaata tulemust ja salvesta muudatus.
 
-\## Piirangud
+## Piirangud
 
 Näidisprojekt on mõeldud tunnitööks tegemiseks, kus kasutan Github desktop-i ja github.com
 
