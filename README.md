@@ -18,3 +18,7 @@ Projekt dokumenteerib GitHubi harjutustöö käigus tehtud sammud ja toimingud.
 
 3\. Vaata tulemust ja salvesta muudatus.
 
+\## Piirangud
+
+Näidisprojekt on mõeldud tunnitööks tegemiseks, kus kasutan Github desktop-i ja github.com
+
